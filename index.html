@@ -209,13 +209,13 @@
       } catch (e) { return Promise.resolve(); }
     }
     cgInit().then(function () { return createUnityInstance(canvas, {
-      dataUrl: 'Build/afa131da30a9c770c6620e692b430380.data.unityweb',
+      dataUrl: 'Build/00f3b210527fd9fba712289b2d2eba91.data.unityweb',
       frameworkUrl: 'Build/04d828082cada0f54f64799779755241.framework.js.unityweb',
       codeUrl: 'Build/150dab83441253dc4d96dd19534fedc4.wasm.unityweb',
       streamingAssetsUrl: 'StreamingAssets',
       companyName: "Game and Disc",
       productName: "Midnight Ramen",
-      productVersion: "29/11 15:43",
+      productVersion: "29/11 15:47",
       matchWebGLToCanvasSize: true,
       devicePixelRatio: Math.min(window.devicePixelRatio || 1, /Android|iPhone|iPad|iPod|Mobi/i.test(navigator.userAgent) ? 1.5 : 2),   // 22/11 : 1,5 sur telephone (fluidite)
     }, p => { window.__progres(p); }); })
