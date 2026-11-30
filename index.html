@@ -191,7 +191,7 @@
     }, 3500);
   })();
   </script>
-  <script src="Build/4fb2b9167d55d173922758c928367bd3.loader.js"></script>
+  <script src="Build/1c2b4aa20f95477cafb72c0aa5daf0ca.loader.js"></script>
   <script>
     const canvas = document.querySelector('#unity-canvas');
     // 23/11 : le kit CrazyGames s'initialise AVANT le jeu (la sauvegarde lit son module de donnees des le lancement).
@@ -209,13 +209,13 @@
       } catch (e) { return Promise.resolve(); }
     }
     cgInit().then(function () { return createUnityInstance(canvas, {
-      dataUrl: 'Build/a24227b8f7f4d8e54eccd8aad6065c7b.data.unityweb',
+      dataUrl: 'Build/6b985c3b13459c750027635cfdda09d1.data.unityweb',
       frameworkUrl: 'Build/410d7af5a1012595547410e6ef8bf204.framework.js.unityweb',
-      codeUrl: 'Build/2381ca6d0cc115061cfbeb38e63d29f6.wasm.unityweb',
+      codeUrl: 'Build/4a44bf8bb2f7c091cb568b1d9f4395e3.wasm.unityweb',
       streamingAssetsUrl: 'StreamingAssets',
       companyName: "Game and Disc",
       productName: "Midnight Ramen",
-      productVersion: "30/11 20:13",
+      productVersion: "30/11 21:36",
       matchWebGLToCanvasSize: true,
       devicePixelRatio: Math.min(window.devicePixelRatio || 1, /Android|iPhone|iPad|iPod|Mobi/i.test(navigator.userAgent) ? 1.5 : 2),   // 22/11 : 1,5 sur telephone (fluidite)
     }, p => { window.__progres(p); }); })
